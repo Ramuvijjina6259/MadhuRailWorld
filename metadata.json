@@ -1,0 +1,6 @@
+{
+  "name": "MADHU RAILWORLD",
+  "description": "An immersive, cinematic 3D railway-themed website dedicated to Indian Railways and the ultimate rail fan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

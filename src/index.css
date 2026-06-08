@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  --font-tech: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom scrollbar configurations */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ef4444;
+}
+
+/* Smooth behaviors */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #020617; /* Slate 950 */
+  /* Combine a dark background with subtle railway track schematics and girders */
+  background-image: 
+    /* Sleepers pattern: thin horizontal bands */
+    linear-gradient(rgba(255, 255, 255, 0.006) 4px, transparent 4px),
+    /* Steel rails: two vertical glowing lines spaced like tracks */
+    linear-gradient(90deg, rgba(239, 68, 68, 0.015) 1px, transparent 1px, transparent 48px, rgba(239, 68, 68, 0.015) 49px, transparent 49px),
+    /* Subtle mechanical grid blueprint */
+    linear-gradient(rgba(148, 163, 184, 0.01) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.01) 1px, transparent 1px);
+  background-size: 100% 60px, 50px 100%, 40px 40px, 40px 40px;
+  background-position: center top, center top, center top, center top;
+  overflow-x: hidden;
+}
